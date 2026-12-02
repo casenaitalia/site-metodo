@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elopement Wedding na Itália · Coleção Casar na Itália</title>
+<meta name="description" content="O caminho para casar a dois na Itália: na igreja, no civil ou numa cerimônia simbólica, com o roteiro do dia e quanto custa de verdade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--oliva-escuro:#222C19;--oliva:#3A4A2E;--ouro:#C2A45A;--creme:#F7F1E7;--texto:#2E3A24}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--creme);color:var(--oliva-escuro);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  section{padding:44px 20px}
+  .wrap{max-width:520px;margin:0 auto}
+  h1,h2,h3{font-family:'Lora',Georgia,serif;font-weight:700;line-height:1.2}
+  h2{font-size:27px;margin-bottom:14px}
+  h3{font-size:20px;margin-bottom:6px}
+  p{color:var(--texto)}
+  .selo{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oliva);margin-bottom:10px}
+  .selo.claro{color:var(--ouro)}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:17px;border-radius:14px;background:var(--oliva-escuro);color:var(--creme)}
+  .btn.ouro{background:var(--ouro);color:var(--oliva-escuro)}
+  .info{text-align:center;font-size:14.5px;color:var(--texto);margin-top:10px}
+
+  /* hero */
+  .hero{padding-top:36px;text-align:center}
+  .hero img{width:68%;max-width:280px;border-radius:10px;box-shadow:0 14px 34px rgba(34,44,25,.28);margin:6px auto 26px;display:block}
+  .hero h1{font-size:33px;margin-bottom:12px}
+  .hero .sub{font-size:17.5px;margin-bottom:24px}
+
+  /* escuro */
+  .escuro{background:var(--oliva-escuro)}
+  .escuro h2,.escuro h3{color:var(--creme)}
+  .escuro p{color:#E9E2D3}
+  .card{border-top:1px solid rgba(194,164,90,.45);padding:18px 0}
+  .card:last-child{border-bottom:1px solid rgba(194,164,90,.45)}
+
+  /* caminhos */
+  .caminho{background:#fff;border-radius:14px;padding:18px;margin-bottom:12px;border:1px solid rgba(34,44,25,.1)}
+  .caminho .exige{font-size:15px;margin-top:6px}
+  .caminho .exige b{color:var(--oliva-escuro)}
+
+  /* faixas */
+  .faixas{display:grid;gap:10px;margin:18px 0 14px}
+  .faixa{background:#fff;border-radius:14px;padding:14px 18px;border-left:4px solid var(--ouro)}
+  .faixa .nome{font-weight:700;font-size:16px}
+  .faixa .valor{font-family:'Lora',Georgia,serif;font-weight:700;font-size:22px}
+  .faixa .reais{font-size:14.5px;color:var(--texto)}
+  .nota{font-size:14.5px;color:var(--texto)}
+
+  /* lista */
+  ul.lista{list-style:none;margin-top:6px}
+  ul.lista li{position:relative;padding:10px 0 10px 30px;border-bottom:1px solid rgba(34,44,25,.1);color:var(--texto)}
+  ul.lista li::before{content:"✓";position:absolute;left:4px;top:10px;color:var(--ouro);font-weight:700}
+  .ensino{margin-top:18px;font-style:italic}
+
+  /* por que eu */
+  .eu{text-align:center}
+  .eu img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid var(--ouro);margin-bottom:14px}
+  .eu p{text-align:left;margin-bottom:12px}
+  .assina{font-weight:700;text-align:center!important;margin-top:6px}
+  .assina span{display:block;font-weight:400;font-size:14.5px}
+
+  /* oferta */
+  .oferta{text-align:center}
+  .preco{font-family:'Lora',Georgia,serif;font-weight:700;font-size:56px;color:var(--creme);line-height:1;margin:8px 0 6px}
+  .preco small{font-size:24px;vertical-align:top;margin-right:4px}
+  .oferta .info{color:#E9E2D3}
+
+  /* faq */
+  details{border-bottom:1px solid rgba(34,44,25,.14);padding:14px 0}
+  summary{font-weight:600;cursor:pointer;list-style:none;position:relative;padding-right:28px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:22px;color:var(--ouro)}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:8px;font-size:16px}
+
+  footer{text-align:center;padding:30px 20px 110px;font-size:14px;color:var(--texto)}
+  footer .lema{font-family:'Lora',Georgia,serif;font-size:18px;color:var(--oliva-escuro);margin-bottom:6px}
+
+  /* barra fixa */
+  .barra{position:fixed;left:0;right:0;bottom:0;background:var(--oliva-escuro);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s ease;z-index:9}
+  .barra.on{transform:none}
+  .barra .p{color:var(--creme);font-weight:700;font-size:19px}
+  .barra .btn{padding:12px 20px;font-size:16px;flex:0 0 auto}
+
+  /* capa com foto */
+  .capa{background:var(--oliva-escuro);color:var(--creme)}
+  .capa-foto-box{position:relative;height:64vh;min-height:420px;max-height:720px;overflow:hidden}
+  .capa-foto{width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}
+  .capa-foto-box::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(34,44,25,0),rgba(34,44,25,1))}
+  .capa-texto{position:relative;max-width:520px;margin:-56px auto 0;padding:0 20px 40px;z-index:1}
+  .capa h1{font-size:36px;color:var(--creme);margin-bottom:12px}
+  .capa .sub{font-size:17.5px;color:#F1EBDD;margin-bottom:22px}
+  .capa .info{color:#E9E2D3}
+
+  /* faixa de foto */
+  .foto-faixa{display:block;width:100%;height:300px;object-fit:cover}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .duas img{width:100%;height:240px;object-fit:cover;display:block}
+
+  /* capa do guia na oferta */
+  .oferta .guia{width:56%;max-width:230px;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.4);margin:6px auto 18px;display:block}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1585798279880081');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- 1. HERO -->
+<header class="capa">
+  <div class="capa-foto-box"><img src="/elopement/img/casal-lavanda.jpg" alt="Casal de noivos num campo de lavanda na Úmbria" class="capa-foto"></div>
+  <div class="capa-texto">
+    <div class="selo claro">Coleção Casar na Itália · Volume 2</div>
+    <h1>Elopement Wedding na Itália</h1>
+    <p class="sub">O caminho para casar a dois na Itália (na igreja, no civil ou numa cerimônia simbólica), com o roteiro do dia e quanto custa de&nbsp;verdade.</p>
+    <a class="btn ouro compra" href="https://sun.eduzz.com/7977G6JV9E">Quero o guia</a>
+    <p class="info">R$97 · acesso imediato · PDF para ler no celular · 50&nbsp;páginas</p>
+  </div>
+</header>
+
+<!-- 2. O QUE NINGUÉM TE CONTA -->
+<section class="escuro">
+  <div class="wrap">
+    <div class="selo claro">O que ninguém te conta</div>
+    <h2>Casar a dois é simples. Mas não é improvisado.</h2>
+    <p style="margin-bottom:20px">Num casamento com cem convidados, um atraso se dilui. Num casamento a dois, cada horário depende do outro: a hora que a igreja dá, a luz que acaba, o barco, o jantar. E muitas vezes ninguém está&nbsp;coordenando.</p>
+
+    <div class="card">
+      <h3>Vocês não escolhem o horário. Vocês recebem.</h3>
+      <p>A igreja ou o Comune dá a hora da cerimônia. A luz e a temporada decidem o resto do&nbsp;dia.</p>
+    </div>
+    <div class="card">
+      <h3>Nem toda igreja linda casa quem é de fora</h3>
+      <p>Algumas só casam quem mora na paróquia. Outras pedem que o casal traga o próprio&nbsp;padre.</p>
+    </div>
+    <div class="card">
+      <h3>O lugar dos sonhos pode não servir para o civil</h3>
+      <p>Só celebra o civil o lugar autorizado pelo Comune. Fora dele, a cerimônia é&nbsp;simbólica.</p>
+    </div>
+    <div class="card">
+      <h3>Metade do orçamento padrão existe para convidados</h3>
+      <p>Tire os convidados e muitas linhas perdem a função. Te mostro o que dá para não contratar sem perder&nbsp;nada.</p>
+    </div>
+  </div>
+</section>
+
+<img class="foto-faixa" src="/elopement/img/casal-por-do-sol.jpg" alt="Casal de noivos ao pôr do sol na Úmbria" loading="lazy">
+
+<!-- 3. OS TRÊS CAMINHOS -->
+<section>
+  <div class="wrap">
+    <div class="selo">Os três caminhos</div>
+    <h2>Primeiro vocês escolhem como casar. Depois, onde.</h2>
+    <div class="caminho">
+      <h3>Civil, no Comune</h3>
+      <p>Com validade legal na Itália e, depois de registrado, no&nbsp;Brasil.</p>
+      <p class="exige"><b>Exige:</b> declaração do consulado e certidões apostiladas.</p>
+    </div>
+    <div class="caminho">
+      <h3>Religiosa, na igreja</h3>
+      <p>O rito católico completo, numa igreja&nbsp;italiana.</p>
+      <p class="exige"><b>Exige:</b> processo na sua paróquia, na sua diocese e na diocese italiana.</p>
+    </div>
+    <div class="caminho">
+      <h3>Simbólica</h3>
+      <p>Livre e personalizada. O civil fica no Brasil, antes ou depois da&nbsp;viagem.</p>
+      <p class="exige"><b>Exige:</b> nenhum documento obrigatório na Itália.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. QUANTO CUSTA -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="selo">Quanto custa</div>
+    <h2>O mesmo elopement, três orçamentos</h2>
+    <p>A diferença não está no cenário. Está no que vocês escolhem colocar nele. O guia abre cada faixa item por item, com os valores que eu mesma pedi a fornecedores italianos em&nbsp;2026.</p>
+    <div class="faixas">
+      <div class="faixa"><div class="nome">Essencial</div><div class="valor">€3.127 a €3.571</div><div class="reais">R$18.762 a R$21.426</div></div>
+      <div class="faixa"><div class="nome">Intermediária</div><div class="valor">€5.088 a €5.714</div><div class="reais">R$30.528 a R$34.284</div></div>
+      <div class="faixa"><div class="nome">Arrojada</div><div class="valor">a partir de €9.855</div><div class="reais">a partir de R$59.130</div></div>
+    </div>
+    <p class="nota">Valores do que se paga na Itália, para cerimônia, fotos, um passeio e um jantar a dois, já com a reserva de 7% para imprevistos. Sem passagens nem hospedagem. Câmbio de €1 = R$6. São referências para planejar, não promessa&nbsp;fechada.</p>
+  </div>
+</section>
+
+<div class="duas">
+  <img src="/elopement/img/passeio-ape.jpg" alt="Noivos num passeio de Ape pela vila" loading="lazy">
+  <img src="/elopement/img/charrete.jpg" alt="Noivos num passeio de charrete" loading="lazy">
+</div>
+
+<!-- 5. DENTRO DO GUIA -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="selo">Dentro do guia</div>
+    <h2>O que você leva</h2>
+    <ul class="lista">
+      <li>Os três caminhos da cerimônia e o que cada um exige</li>
+      <li>Dois calendários: o de quem casa na igreja e o de quem escolhe o simbólico</li>
+      <li>11 regiões, dos lagos do norte à Puglia, cada uma com a pergunta certa a fazer antes de se apaixonar pela foto</li>
+      <li>Casar numa ilha: as regras que surpreendem</li>
+      <li>O roteiro do dia, hora a hora, e as três agendas que mandam nele</li>
+      <li>O orçamento em três faixas, item por item, com a origem de cada número</li>
+      <li>O que você pode não contratar sem perder nada</li>
+      <li>O que vale trazer do Brasil, e o que não vale</li>
+      <li>Como não ficar sozinha no dia: por conta própria, coordenação só do dia ou assessoria</li>
+      <li>Votos, fotos e exercícios para fazer a dois</li>
+    </ul>
+    <p class="ensino">Este é um guia de ensino. Eu te dou o caminho e o critério. As escolhas são de&nbsp;vocês.</p>
+  </div>
+</section>
+
+<!-- 6. POR QUE EU -->
+<section style="padding-top:8px">
+  <div class="wrap eu">
+    <div class="selo">Por que eu</div>
+    <img src="/elopement/img/vivi.jpg" alt="Vívi Temperine">
+    <h2>Eu perguntei. Eles responderam.</h2>
+    <p>Casei na igreja em Assis, na Itália, em 2019. Para esta edição, voltei a fazer o que fiz no meu próprio casamento: escrevi para igrejas, prefeituras, hotéis e fornecedores italianos, e trouxe para estas páginas o que eles&nbsp;responderam.</p>
+    <p>Não sou wedding planner e não organizo o seu casamento. Sou jornalista: eu apuro, e te entrego o caminho na ordem&nbsp;certa.</p>
+    <p class="assina">Vívi Temperine<span>Jornalista · Método Casar na Itália</span></p>
+  </div>
+</section>
+
+<!-- 7. OFERTA -->
+<section class="escuro oferta" id="oferta">
+  <div class="wrap">
+    <div class="selo claro">A oferta</div>
+    <img class="guia" src="/elopement/img/capa-guia.jpg" alt="Capa do guia Elopement Wedding na Itália" loading="lazy">
+    <h2>Elopement Wedding na Itália</h2>
+    <div class="preco"><small>R$</small>97</div>
+    <p class="info" style="margin-bottom:20px">Pagamento único · acesso imediato</p>
+    <a class="btn ouro compra" href="https://sun.eduzz.com/7977G6JV9E">Quero o guia</a>
+    <p class="info">Compra segura pela Eduzz · 7 dias de garantia</p>
+  </div>
+</section>
+
+<!-- 8. PERGUNTAS -->
+<section>
+  <div class="wrap">
+    <div class="selo">Antes de comprar</div>
+    <h2>Perguntas honestas</h2>
+    <details>
+      <summary>Serve se a gente ainda não escolheu a região?</summary>
+      <p>Serve especialmente. O guia mostra 11 regiões, cada uma com a pergunta que decide se ela funciona para o caminho de cerimônia que vocês escolheram.</p>
+    </details>
+    <details>
+      <summary>E se a gente for casar na igreja?</summary>
+      <p>O guia mostra que o caminho religioso existe, os prazos e as surpresas que ele traz. O passo a passo dos documentos está no guia <a href="https://casamentocatolico.metodocasarnaitalia.com.br/" style="color:var(--oliva-escuro)">Da Tua Paróquia ao Altar Italiano</a>.</p>
+    </details>
+    <details>
+      <summary>Podemos levar alguns convidados?</summary>
+      <p>Podem. No formato original não há convidados, mas quem manda no casamento são vocês. Pais e irmãos cabem no elopement.</p>
+    </details>
+    <details>
+      <summary>Os valores são reais?</summary>
+      <p>Sim. Vieram de cotações que eu pedi a fornecedores italianos em 2026 e de faixas de mercado que levantei. O guia diz de onde vem cada número. Preços mudam: são referência para planejar, não promessa fechada.</p>
+    </details>
+    <details>
+      <summary>Você organiza o nosso casamento?</summary>
+      <p>Não. Eu não sou wedding planner e não executo casamentos. Para quem quer alguém decidindo junto, existe a <a href="/mentoria/" style="color:var(--oliva-escuro)">Mentoria Elopement</a>.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="lema">a verdade por trás do sonho</div>
+  Vívi Temperine · Método Casar na Itália · @naitaliaeucaso<br>
+  Conteúdo educacional. Não realizamos a organização, a contratação ou a execução de casamentos.
+</footer>
+
+<div class="barra" id="barra">
+  <span class="p">R$97</span>
+  <a class="btn ouro compra" href="https://sun.eduzz.com/7977G6JV9E">Quero o guia</a>
+</div>
+
+<script>
+  document.querySelectorAll('.compra').forEach(function(a){
+    a.addEventListener('click',function(){ if(window.fbq) fbq('track','InitiateCheckout',{content_name:'Guia Elopement',value:97,currency:'BRL'}); });
+  });
+  var barra=document.getElementById('barra'), oferta=document.getElementById('oferta');
+  window.addEventListener('scroll',function(){
+    var r=oferta.getBoundingClientRect();
+    var naOferta=r.top<window.innerHeight && r.bottom>0;
+    barra.classList.toggle('on', window.scrollY>window.innerHeight*0.9 && !naOferta);
+  },{passive:true});
+</script>
+</body>
+</html>
