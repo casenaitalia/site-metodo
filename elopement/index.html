@@ -96,6 +96,16 @@
   .capa .sub{font-size:17.5px;color:#F1EBDD;margin-bottom:22px}
   .capa .info{color:#E9E2D3}
 
+  @media(min-width:900px){
+    .capa-foto-box{height:72vh;max-height:760px}
+    .capa-foto{object-position:center 30%}
+    .capa-texto{max-width:760px}
+    .capa h1{font-size:46px}
+    .foto-faixa{height:440px;object-position:center 80%}
+    .capa .btn{max-width:420px;margin:0 auto}
+    .duas img{height:420px}
+  }
+
   /* faixa de foto */
   .foto-faixa{display:block;width:100%;height:300px;object-fit:cover}
   .duas{display:grid;grid-template-columns:1fr 1fr;gap:4px}
@@ -103,6 +113,32 @@
 
   /* capa do guia na oferta */
   .oferta .guia{width:56%;max-width:230px;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.4);margin:6px auto 18px;display:block}
+
+  @media(min-width:900px){
+    section{padding:80px 40px!important}
+    .wrap{max-width:1080px}
+    h2{font-size:36px;max-width:760px}
+    section>.wrap>p{max-width:760px}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:12px}
+    .cards .card:nth-last-child(2){border-bottom:1px solid rgba(194,164,90,.45)}
+    .caminhos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .caminho{margin:0;padding:24px}
+    .faixas{grid-template-columns:repeat(3,1fr);gap:18px}
+    ul.lista{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+    .eu{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:center;text-align:left;max-width:900px}
+    .eu img{width:240px;height:240px;margin:0}
+    .eu .selo{text-align:left}
+    .eu h2{text-align:left}
+    .assina{text-align:left!important}
+    .oferta-grid{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:center;max-width:820px;margin:0 auto;text-align:left}
+    .oferta .guia{width:100%;max-width:300px;margin:0}
+    .oferta .preco{margin-top:4px}
+    .oferta-txt .info{text-align:left}
+    .oferta-txt .btn{max-width:360px}
+    #oferta .selo{text-align:center;margin-bottom:28px}
+    details{max-width:820px}
+    .barra{display:none}
+  }
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -126,7 +162,7 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
 
 <!-- 1. HERO -->
 <header class="capa">
-  <div class="capa-foto-box"><img src="/elopement/img/casal-lavanda.jpg" alt="Casal de noivos num campo de lavanda na Úmbria" class="capa-foto"></div>
+  <div class="capa-foto-box"><picture><source media="(min-width: 900px)" srcset="/elopement/img/casal-lavanda-largo.jpg"><img src="/elopement/img/casal-lavanda.jpg" alt="Casal de noivos num campo de lavanda na Úmbria" class="capa-foto"></picture></div>
   <div class="capa-texto">
     <div class="selo claro">Coleção Casar na Itália · Volume 2</div>
     <h1>Elopement Wedding na Itália</h1>
@@ -143,6 +179,7 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
     <h2>Casar a dois é simples. Mas não é improvisado.</h2>
     <p style="margin-bottom:20px">Num casamento com cem convidados, um atraso se dilui. Num casamento a dois, cada horário depende do outro: a hora que a igreja dá, a luz que acaba, o barco, o jantar. E muitas vezes ninguém está&nbsp;coordenando.</p>
 
+    <div class="cards">
     <div class="card">
       <h3>Vocês não escolhem o horário. Vocês recebem.</h3>
       <p>A igreja ou o Comune dá a hora da cerimônia. A luz e a temporada decidem o resto do&nbsp;dia.</p>
@@ -159,6 +196,7 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
       <h3>Metade do orçamento padrão existe para convidados</h3>
       <p>Tire os convidados e muitas linhas perdem a função. Te mostro o que dá para não contratar sem perder&nbsp;nada.</p>
     </div>
+    </div>
   </div>
 </section>
 
@@ -169,6 +207,7 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="selo">Os três caminhos</div>
     <h2>Primeiro vocês escolhem como casar. Depois, onde.</h2>
+    <div class="caminhos">
     <div class="caminho">
       <h3>Civil, no Comune</h3>
       <p>Com validade legal na Itália e, depois de registrado, no&nbsp;Brasil.</p>
@@ -183,6 +222,7 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
       <h3>Simbólica</h3>
       <p>Livre e personalizada. O civil fica no Brasil, antes ou depois da&nbsp;viagem.</p>
       <p class="exige"><b>Exige:</b> nenhum documento obrigatório na Itália.</p>
+    </div>
     </div>
   </div>
 </section>
@@ -231,12 +271,14 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
 <!-- 6. POR QUE EU -->
 <section style="padding-top:8px">
   <div class="wrap eu">
-    <div class="selo">Por que eu</div>
     <img src="/elopement/img/vivi.jpg" alt="Vívi Temperine">
+    <div class="eu-txt">
+    <div class="selo">Por que eu</div>
     <h2>Eu perguntei. Eles responderam.</h2>
     <p>Casei na igreja em Assis, na Itália, em 2019. Para esta edição, voltei a fazer o que fiz no meu próprio casamento: escrevi para igrejas, prefeituras, hotéis e fornecedores italianos, e trouxe para estas páginas o que eles&nbsp;responderam.</p>
     <p>Não sou wedding planner e não organizo o seu casamento. Sou jornalista: eu apuro, e te entrego o caminho na ordem&nbsp;certa.</p>
     <p class="assina">Vívi Temperine<span>Jornalista · Método Casar na Itália</span></p>
+    </div>
   </div>
 </section>
 
@@ -244,12 +286,16 @@ src="https://www.facebook.com/tr?id=1585798279880081&ev=PageView&noscript=1"
 <section class="escuro oferta" id="oferta">
   <div class="wrap">
     <div class="selo claro">A oferta</div>
+    <div class="oferta-grid">
     <img class="guia" src="/elopement/img/capa-guia.jpg" alt="Capa do guia Elopement Wedding na Itália" loading="lazy">
+    <div class="oferta-txt">
     <h2>Elopement Wedding na Itália</h2>
     <div class="preco"><small>R$</small>97</div>
     <p class="info" style="margin-bottom:20px">Pagamento único · acesso imediato</p>
     <a class="btn ouro compra" href="https://sun.eduzz.com/7977G6JV9E">Quero o guia</a>
     <p class="info">Compra segura pela Eduzz · 7 dias de garantia</p>
+    </div>
+    </div>
   </div>
 </section>
 
